@@ -90,7 +90,7 @@ Execute the program using runserver command.
 
 <body>
 
-<img src="/static/logo.png">
+<img src="/static/logo.png" height="100" width="540">
 <h2 style="text-align:center;">Slot Timetable   Sabarathinam .S (26018193)</h2>
 
 <table>
